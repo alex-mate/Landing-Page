@@ -98,10 +98,10 @@ button {
 
 .sign-up {
   border: none;
-  border-radius: 999px;
+  border-radius: 6px;
   color: white;
   font-weight: 600;
-  padding: 10px 24px;
+  padding: 8px 28px;
 }
 
 .information {
@@ -152,4 +152,88 @@ button {
 
 .info-text {
   margin: 0;
+}
+
+.qoute {
+  background-color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  padding: 80px 0;
+}
+
+.qoute-content {
+  width: min(100%, 820px);
+  padding: 0 32px;
+}
+
+.text-qoute {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 300;
+  color: #1f2937;
+}
+
+.author-qoute {
+  margin: 12px 0 0;
+  font-weight: 900;
+  color: #1f2937;
+  text-align: right;
+}
+
+.cta {
+  display: flex;
+  justify-content: center;
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.cta-content {
+  width: min(100%, 900px);
+  background-color: #3882f6;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 36px 80px;
+  gap: 24px;
+}
+
+.cta-copy {
+  display: flex;
+  flex-direction: column;
+}
+
+.cta-title,
+.cta-text,
+.button-cta {
+  color: white;
+}
+
+.cta-title {
+  font-weight: bold;
+  margin: 0 0 6px;
+}
+
+.cta-text {
+  margin: 0;
+}
+
+.cta-button {
+  display: flex;
+  align-items: center;
+}
+
+.button-cta {
+  background-color: transparent;
+  border: 2px solid #f9faf8;
+  border-radius: 6px;
+  color: #f9faf8;
+  font-weight: 600;
+  padding: 6px 26px;
+}
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #e5e7eb;
 }
